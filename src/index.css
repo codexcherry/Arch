@@ -1,0 +1,91 @@
+:root {
+  --bg: #0e1117;
+  --bg2: #161b22;
+  --bg3: #1c2333;
+  --border: rgba(0, 212, 255, 0.12);
+  --border2: rgba(255, 255, 255, 0.06);
+  --cyan: #00d4ff;
+  --purple: #a855f7;
+  --green: #00ff87;
+  --gold: #ffd700;
+  --orange: #ff6b35;
+  --blue: #4facfe;
+  --pink: #f472b6;
+  --txt: #e2e8f0;
+  --txt2: #8da0bc;
+  --txt3: #3d5070;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body, #root { height: 100%; overflow: hidden; }
+body {
+  background: var(--bg);
+  color: var(--txt);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+}
+
+/* Scrollbars */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(0, 212, 255, 0.15); border-radius: 2px; }
+
+/* React Flow overrides */
+.react-flow__renderer { background: var(--bg) !important; }
+.react-flow__controls {
+  background: var(--bg2) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 10px !important;
+  box-shadow: none !important;
+  overflow: hidden;
+}
+.react-flow__controls-button {
+  background: var(--bg2) !important;
+  border: none !important;
+  border-bottom: 1px solid var(--border) !important;
+  color: var(--txt2) !important;
+  transition: .15s !important;
+}
+.react-flow__controls-button:hover {
+  background: var(--bg3) !important;
+  color: var(--cyan) !important;
+}
+.react-flow__controls-button:last-child { border-bottom: none !important; }
+.react-flow__controls-button svg { fill: currentColor !important; }
+
+.react-flow__minimap {
+  background: var(--bg) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 10px !important;
+}
+.react-flow__minimap-mask { fill: rgba(0,0,0,.5) !important; }
+
+.react-flow__edge-path { stroke-opacity: 0.8 !important; }
+
+.react-flow__handle {
+  width: 10px !important;
+  height: 10px !important;
+  border-radius: 50% !important;
+  border: 2px solid rgba(0, 212, 255, 0.5) !important;
+  background: #161b22 !important;
+  transition: background .15s, border-color .15s !important;
+}
+.react-flow__handle:hover,
+.react-flow__handle.connecting {
+  background: var(--cyan) !important;
+  border-color: var(--cyan) !important;
+}
+
+.react-flow__node.selected > div {
+  border-color: var(--cyan) !important;
+  box-shadow: 0 0 0 2px rgba(0, 212, 255, 0.2) !important;
+}
+
+/* Input / textarea base */
+input, textarea {
+  font-family: inherit;
+  background: transparent;
+  color: var(--txt);
+  border: none;
+  outline: none;
+  resize: none;
+}
